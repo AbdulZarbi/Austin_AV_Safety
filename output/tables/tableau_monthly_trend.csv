@@ -1,0 +1,334 @@
+date,company,incidents
+2021-05-01,Transdev,1
+2021-07-01,Cruise/GM,1
+2021-07-01,May Mobility,1
+2021-07-01,Toyota,1
+2021-08-01,Argo AI,2
+2021-08-01,Cruise/GM,1
+2021-08-01,May Mobility,2
+2021-08-01,Toyota,1
+2021-08-01,Transdev,5
+2021-08-01,Waymo,3
+2021-08-01,WeRide Corp,1
+2021-08-01,Zoox,3
+2021-09-01,Apple,1
+2021-09-01,Argo AI,1
+2021-09-01,Beep,1
+2021-09-01,Local Motors Industries,1
+2021-09-01,Robotic Research,1
+2021-09-01,Transdev,8
+2021-09-01,Waymo,6
+2021-09-01,Zoox,1
+2021-10-01,Cruise/GM,2
+2021-10-01,Easymile Inc.,2
+2021-10-01,Transdev,4
+2021-10-01,Waymo,5
+2021-10-01,Zoox,2
+2021-11-01,Argo AI,1
+2021-11-01,Cruise/GM,1
+2021-11-01,Ford,2
+2021-11-01,Pony.ai,1
+2021-11-01,Transdev,4
+2021-11-01,Waymo,4
+2021-11-01,WeRide Corp,1
+2021-12-01,Cruise/GM,8
+2021-12-01,Hyundai Motor America,1
+2021-12-01,Transdev,2
+2021-12-01,Waymo,2
+2021-12-01,Zoox,1
+2022-01-01,Waymo,4
+2022-01-01,Zoox,1
+2022-02-01,Cruise/GM,3
+2022-02-01,Waymo,6
+2022-02-01,Zoox,1
+2022-03-01,Argo AI,1
+2022-03-01,Cruise/GM,2
+2022-03-01,Ford,1
+2022-03-01,Waymo,3
+2022-04-01,Argo AI,1
+2022-04-01,Cruise/GM,10
+2022-04-01,Ford,1
+2022-04-01,Pony.ai,1
+2022-04-01,TuSimple,1
+2022-04-01,Waymo,3
+2022-04-01,Zoox,2
+2022-05-01,Argo AI,1
+2022-05-01,Beep,1
+2022-05-01,Cruise/GM,3
+2022-05-01,Ford,2
+2022-05-01,May Mobility,1
+2022-05-01,Motional,1
+2022-05-01,"Navistar, Inc.",1
+2022-05-01,Pony.ai,1
+2022-05-01,Transdev,2
+2022-05-01,Waymo,3
+2022-05-01,Zoox,1
+2022-06-01,Apple,1
+2022-06-01,Argo AI,2
+2022-06-01,Cruise/GM,1
+2022-06-01,Ford,2
+2022-06-01,"Mercedes-Benz USA, LLC",1
+2022-06-01,"Navistar, Inc.",1
+2022-06-01,Pony.ai,1
+2022-06-01,Transdev,2
+2022-06-01,Waymo,2
+2022-07-01,Cruise/GM,8
+2022-07-01,Daimler/Torc,1
+2022-07-01,Toyota,1
+2022-07-01,Transdev,6
+2022-07-01,Waymo,6
+2022-07-01,Zoox,3
+2022-08-01,Argo AI,2
+2022-08-01,Cruise/GM,4
+2022-08-01,Daimler/Torc,1
+2022-08-01,Easymile Inc.,1
+2022-08-01,First Transit,1
+2022-08-01,Ford,2
+2022-08-01,Kodiak,1
+2022-08-01,May Mobility,1
+2022-08-01,PACCAR,2
+2022-08-01,Transdev,7
+2022-08-01,Waymo,9
+2022-08-01,Zoox,1
+2022-09-01,Argo AI,1
+2022-09-01,Cruise/GM,2
+2022-09-01,Ford,1
+2022-09-01,May Mobility,1
+2022-09-01,Toyota,1
+2022-09-01,Transdev,4
+2022-09-01,Waymo,4
+2022-10-01,Argo AI,2
+2022-10-01,Ford,2
+2022-10-01,Toyota,1
+2022-10-01,Transdev,1
+2022-10-01,Waymo,1
+2022-11-01,Aurora,1
+2022-11-01,Transdev,3
+2022-11-01,Waymo,3
+2022-11-01,Zoox,2
+2022-12-01,Beep,1
+2022-12-01,Cruise/GM,4
+2022-12-01,"Mercedes-Benz USA, LLC",1
+2022-12-01,NVIDIA CORP,2
+2022-12-01,Transdev,11
+2022-12-01,Waymo,4
+2022-12-01,Zoox,4
+2023-01-01,Motional,1
+2023-01-01,Robotic Research,1
+2023-01-01,Transdev,1
+2023-01-01,Waymo,4
+2023-01-01,WeRide Corp,1
+2023-01-01,Zoox,1
+2023-02-01,Cruise/GM,4
+2023-02-01,Kodiak,1
+2023-02-01,Motional,1
+2023-02-01,PACCAR,1
+2023-02-01,Transdev,1
+2023-02-01,Waymo,4
+2023-02-01,Zoox,1
+2023-03-01,Cruise/GM,10
+2023-03-01,"Mercedes-Benz USA, LLC",2
+2023-03-01,Transdev,10
+2023-03-01,Waymo,8
+2023-03-01,Zoox,3
+2023-04-01,Aurora,1
+2023-04-01,Cruise/GM,10
+2023-04-01,May Mobility,1
+2023-04-01,PACCAR,1
+2023-04-01,Transdev,2
+2023-04-01,Waymo,6
+2023-04-01,Zoox,2
+2023-05-01,Cruise/GM,10
+2023-05-01,Transdev,3
+2023-05-01,Waymo,6
+2023-05-01,WeRide Corp,1
+2023-06-01,Cruise/GM,11
+2023-06-01,Motional,1
+2023-06-01,Pony.ai,1
+2023-06-01,Transdev,1
+2023-06-01,Waymo,6
+2023-06-01,WeRide Corp,1
+2023-06-01,Zoox,2
+2023-07-01,Cruise/GM,16
+2023-07-01,Hyundai Motor America,1
+2023-07-01,May Mobility,1
+2023-07-01,Transdev,3
+2023-07-01,Waymo,6
+2023-08-01,Aurora,1
+2023-08-01,Beep,2
+2023-08-01,Cruise/GM,32
+2023-08-01,Ghost Autonomy Inc.,1
+2023-08-01,May Mobility,1
+2023-08-01,Waymo,12
+2023-08-01,WeRide Corp,1
+2023-09-01,Cruise/GM,22
+2023-09-01,"Mercedes-Benz USA, LLC",1
+2023-09-01,Transdev,1
+2023-09-01,Waymo,9
+2023-09-01,Zoox,1
+2023-10-01,Apollo Autonomous Driving USA,1
+2023-10-01,Avride,1
+2023-10-01,Cruise/GM,16
+2023-10-01,Kodiak,1
+2023-10-01,May Mobility,1
+2023-10-01,PACCAR,1
+2023-10-01,Pony.ai,1
+2023-10-01,Transdev,1
+2023-10-01,Waymo,8
+2023-10-01,WeRide Corp,1
+2023-10-01,Zoox,2
+2023-11-01,Beep,1
+2023-11-01,Transdev,3
+2023-11-01,Waymo,6
+2023-12-01,Aurora,1
+2023-12-01,Daimler/Torc,2
+2023-12-01,PACCAR,1
+2023-12-01,Transdev,1
+2023-12-01,Waymo,12
+2024-01-01,Ghost Autonomy Inc.,1
+2024-01-01,Nuro,2
+2024-01-01,Transdev,1
+2024-01-01,Waymo,8
+2024-01-01,WeRide Corp,1
+2024-01-01,Zoox,3
+2024-02-01,Aurora,1
+2024-02-01,May Mobility,1
+2024-02-01,Motional,1
+2024-02-01,Transdev,1
+2024-02-01,VW ADMT,1
+2024-02-01,Waymo,8
+2024-02-01,Zoox,3
+2024-03-01,Hyundai Motor America,1
+2024-03-01,Nuro,1
+2024-03-01,PACCAR,1
+2024-03-01,Transdev,2
+2024-03-01,VW ADMT,1
+2024-03-01,Waymo,19
+2024-03-01,Zoox,2
+2024-04-01,Aurora,1
+2024-04-01,May Mobility,1
+2024-04-01,PACCAR,1
+2024-04-01,Transdev,1
+2024-04-01,Waymo,10
+2024-04-01,Zoox,1
+2024-05-01,Aurora,1
+2024-05-01,May Mobility,1
+2024-05-01,Nuro,1
+2024-05-01,PACCAR,1
+2024-05-01,Transdev,2
+2024-05-01,VW ADMT,1
+2024-05-01,Waymo,19
+2024-06-01,Aurora,2
+2024-06-01,Beep,1
+2024-06-01,Oxbotica,1
+2024-06-01,PACCAR,2
+2024-06-01,Pony.ai,1
+2024-06-01,Transdev,1
+2024-06-01,VW ADMT,1
+2024-06-01,Waymo,21
+2024-06-01,WeRide Corp,1
+2024-07-01,Aurora,1
+2024-07-01,May Mobility,2
+2024-07-01,PACCAR,1
+2024-07-01,VW ADMT,1
+2024-07-01,"VinFast Auto, LLC",1
+2024-07-01,Waymo,20
+2024-07-01,WeRide Corp,1
+2024-07-01,Zoox,3
+2024-08-01,Motional,1
+2024-08-01,Transdev,1
+2024-08-01,Waymo,31
+2024-09-01,Aurora,4
+2024-09-01,Hyundai Motor America,1
+2024-09-01,May Mobility,1
+2024-09-01,PACCAR,3
+2024-09-01,Transdev,4
+2024-09-01,"VinFast Auto, LLC",1
+2024-09-01,Waymo,40
+2024-10-01,Beep,1
+2024-10-01,Kodiak,1
+2024-10-01,May Mobility,1
+2024-10-01,PACCAR,1
+2024-10-01,"VinFast Auto, LLC",1
+2024-10-01,Waymo,39
+2024-10-01,Zoox,3
+2024-11-01,Aurora,1
+2024-11-01,Cruise/GM,2
+2024-11-01,Mobileye,5
+2024-11-01,PACCAR,2
+2024-11-01,Transdev,1
+2024-11-01,Waymo,43
+2024-12-01,Avride,1
+2024-12-01,Nuro,1
+2024-12-01,Transdev,3
+2024-12-01,Waymo,54
+2024-12-01,WeRide Corp,1
+2024-12-01,Zoox,2
+2025-01-01,Hyundai Motor America,1
+2025-01-01,May Mobility,2
+2025-01-01,Motional,1
+2025-01-01,Transdev,3
+2025-01-01,Waymo,43
+2025-01-01,Zoox,3
+2025-02-01,Aurora,1
+2025-02-01,AutoX Technologies Inc,1
+2025-02-01,Hyundai Motor America,4
+2025-02-01,Kodiak,1
+2025-02-01,Motional,4
+2025-02-01,PACCAR,2
+2025-02-01,Transdev,1
+2025-02-01,Waymo,40
+2025-02-01,Zoox,2
+2025-03-01,Avride,1
+2025-03-01,Kodiak,1
+2025-03-01,"Mercedes-Benz USA, LLC",1
+2025-03-01,NVIDIA CORP,1
+2025-03-01,PACCAR,1
+2025-03-01,Waymo,51
+2025-03-01,Zoox,3
+2025-04-01,May Mobility,3
+2025-04-01,Waymo,61
+2025-04-01,Zoox,2
+2025-05-01,Aurora,1
+2025-05-01,PACCAR,1
+2025-05-01,Waymo,61
+2025-05-01,Zoox,5
+2025-06-01,Avride,1
+2025-06-01,Beep,1
+2025-06-01,Hyundai Motor America,1
+2025-06-01,Motional,1
+2025-06-01,Nuro,1
+2025-06-01,Oxbotica,1
+2025-06-01,Waymo,37
+2025-06-01,Zoox,1
+2025-07-01,May Mobility,2
+2025-07-01,Nuro,1
+2025-07-01,Waymo,31
+2025-07-01,Zoox,3
+2025-08-01,May Mobility,2
+2025-08-01,Nuro,1
+2025-08-01,"Ohmio, Inc.",1
+2025-08-01,Tesla,1
+2025-08-01,Waymo,23
+2025-08-01,Zoox,1
+2025-09-01,Aurora,1
+2025-09-01,Avride,1
+2025-09-01,Beep,1
+2025-09-01,Motional,1
+2025-09-01,Stack AV,1
+2025-09-01,Tesla,1
+2025-09-01,Waymo,25
+2025-09-01,Zoox,2
+2025-10-01,Aurora,1
+2025-10-01,Avride,1
+2025-10-01,Motional,2
+2025-10-01,Tesla,1
+2025-10-01,Waymo,32
+2025-10-01,Zoox,3
+2025-11-01,Aurora,1
+2025-11-01,Beep,1
+2025-11-01,May Mobility,3
+2025-11-01,Motional,1
+2025-11-01,Waymo,42
+2025-11-01,Zoox,2
+2025-12-01,Waymo,2

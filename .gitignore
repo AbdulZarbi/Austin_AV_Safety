@@ -1,0 +1,15 @@
+# R files
+.Rhistory
+.Rdata
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Mac files
+.DS_Store
+
+# Data files (too large for GitHub)
+data/raw/*.csv
+
+# Sensitive info
+.Renviron
