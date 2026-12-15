@@ -13,3 +13,7 @@ data/raw/*.csv
 
 # Sensitive info
 .Renviron
+# Tableau lock files and local workbook copies
+*.twbr
+.~*
+*.twbx
