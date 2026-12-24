@@ -20,8 +20,8 @@ Which companies, cities and states have the most reported self-driving vehicle c
 
 The dashboard is a single page with headline counts, crashes per month by company, the top 10 companies and cities, injury outcomes, a state map and what the self-driving vehicles hit.
 
-- Click a state, company, city or a type in "What the AV hit" (AV = autonomous vehicle) to filter the page; the Austin tile stays fixed. Ctrl-click (Cmd-click on a Mac) to select more than one.
-- The pink line shows the share of crashes with a reported injury over the 3 months ending that month. It is hidden when there are fewer than 20 crashes in those 3 months.
+- Click a state, company, city or a type in "What the AV hit" (AV = autonomous vehicle) to filter the page; the Austin tile stays fixed.
+- The red line shows the share of crashes with a reported injury over the 3 months ending that month. It is hidden when there are fewer than 20 crashes in those 3 months.
 - The monthly chart stops at November 2025 because December 2025 is only partly reported.
 
 ## Data
